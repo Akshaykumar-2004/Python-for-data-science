@@ -1,0 +1,6 @@
+Unlike traditional AI chatbots that rely on general knowledge,
+NotebookLM allows users to "ground" the language model in their own notes and sources,
+creating a personalized AI that is specifically versed in the information relevant to the user.
+This source-grounding approach helps to minimize model "hallucinations" and increases the relevance
+and accuracy of the generated insights and responses.
+It provides citations linking back to the original source material for easy fact-checking.
